@@ -45,8 +45,6 @@ This script provides **custom Qt-based message widgets** that can be used in **m
 ## 📝 Example Usage
 
 ```python
-app = get_qt_app()
-
 show_exception("Quick Title", "Forbidden Message", severity=1)
 show_exception("Quick Title", "Warning Message", severity=0)
 show_info("The script ran properly.")
